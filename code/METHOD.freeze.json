@@ -1,0 +1,189 @@
+{
+  "created_at": "2026-12-28T10:57:04.880292+01:00",
+  "entry_point": null,
+  "input_roots": [
+    "PROTOCOL.md",
+    "ASSUMPTIONS.md",
+    "SOURCE-CHAIN.md",
+    "SCHEMA.md",
+    "code/extract.py",
+    "DISCREPANCIES.md",
+    "METHOD.md",
+    "DATA-MANIFEST.tsv"
+  ],
+  "kind": "method-data",
+  "project_inputs": [
+    {
+      "bytes": 1586,
+      "path": "ASSUMPTIONS.md",
+      "sha256": "11496c5b2f1f27e0de216b4001a7f47dea1e8b7364d6e3eafaeac696a33fc9ab"
+    },
+    {
+      "bytes": 2082,
+      "path": "DATA-MANIFEST.tsv",
+      "sha256": "852368e7d683a486536ac67ed1499a1b8998c1623da82c80fbd63e01562408a0"
+    },
+    {
+      "bytes": 6081,
+      "path": "DISCREPANCIES.md",
+      "sha256": "4cca1deacae14cf140657786c5d53582abdac1905fd3a8ed6c64bb223fb01c9f"
+    },
+    {
+      "bytes": 9855,
+      "path": "METHOD.md",
+      "sha256": "4d80133cb997311ae374b15fd768a7b7785b6d77c31829a8f45ebdb1c1bb1fb1"
+    },
+    {
+      "bytes": 3883,
+      "path": "PROTOCOL.md",
+      "sha256": "076bb87ec2015f7a9d79fec3e56ed3692eac1f51efcbacb73bedbcbb74025a89"
+    },
+    {
+      "bytes": 19950,
+      "path": "SCHEMA.md",
+      "sha256": "2af0842b5edc3be080e7176ed26b71bb1193574f60f983955b0179cc35b56909"
+    },
+    {
+      "bytes": 16680,
+      "path": "SOURCE-CHAIN.md",
+      "sha256": "a19837a4603d0246f44348ce8272c5dba31a6eecb2ffc7acdda55e2cd62c408e"
+    },
+    {
+      "bytes": 10861,
+      "path": "code/extract.py",
+      "sha256": "53b76e6f9b6c5427be506e5ad5657eef5d05d076ca43357152929e31f8f7e24b"
+    }
+  ],
+  "run_id": "77152804-e3d5-4c9a-a659-3191608b3c7b",
+  "schema_version": 2,
+  "sealed_record": {
+    "files": [
+      {
+        "bytes": 20843,
+        "path": "lar.tsv",
+        "retrieval_date": "2026-12-28",
+        "role": "individual LAr triplets",
+        "sealed_path": "files/0001-5da76efcd70632be65e2119630ac8397b6332978b8b8afa6b0092d418be3b6f1",
+        "sha256": "5da76efcd70632be65e2119630ac8397b6332978b8b8afa6b0092d418be3b6f1",
+        "source_url_or_id": "arXiv:1312.4821v2 T3\u20134 + 1206.7007v1 T22,26 + 1205.2448v3",
+        "version": "T008-extract-1"
+      },
+      {
+        "bytes": 214181,
+        "path": "sources/0805.2809v2.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "earlier H1 provenance",
+        "sealed_path": "files/0002-d155087369f912d028383745ab088a446fa2614a07f0a4e84bb7aff7e6feded1",
+        "sha256": "d155087369f912d028383745ab088a446fa2614a07f0a4e84bb7aff7e6feded1",
+        "source_url_or_id": "https://arxiv.org/pdf/0805.2809v2",
+        "version": "v2"
+      },
+      {
+        "bytes": 3327865,
+        "path": "sources/0904.0929v2.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "individual comparison grid",
+        "sealed_path": "files/0003-1119d4b655f84d3abf1da08debd4856da7f8be424c38916c8e9da594120e1bfb",
+        "sha256": "1119d4b655f84d3abf1da08debd4856da7f8be424c38916c8e9da594120e1bfb",
+        "source_url_or_id": "https://arxiv.org/pdf/0904.0929",
+        "version": "v2"
+      },
+      {
+        "bytes": 359108,
+        "path": "sources/0904.1092v2.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "individual comparison grid",
+        "sealed_path": "files/0004-5e5644545974eab193230b96687cf24e479132aba2d723e246d559a10ab2255e",
+        "sha256": "5e5644545974eab193230b96687cf24e479132aba2d723e246d559a10ab2255e",
+        "source_url_or_id": "https://arxiv.org/pdf/0904.1092",
+        "version": "v2"
+      },
+      {
+        "bytes": 640298,
+        "path": "sources/0904.3513v2.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "individual comparison grid",
+        "sealed_path": "files/0005-cd282815e6b88149680510acb671d3eb4a0c925a94585df376061ec48458fa7e",
+        "sha256": "cd282815e6b88149680510acb671d3eb4a0c925a94585df376061ec48458fa7e",
+        "source_url_or_id": "https://arxiv.org/pdf/0904.3513",
+        "version": "v2"
+      },
+      {
+        "bytes": 1201225,
+        "path": "sources/1012.4355v1.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "SpaCal primary",
+        "sealed_path": "files/0006-684efad37e5cb947e64ce82077f0a150cfa190217bf7b5787629445b3f230de0",
+        "sha256": "684efad37e5cb947e64ce82077f0a150cfa190217bf7b5787629445b3f230de0",
+        "source_url_or_id": "https://arxiv.org/pdf/1012.4355v1",
+        "version": "v1"
+      },
+      {
+        "bytes": 309334,
+        "path": "sources/1205.2448v3.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "920 luminosity erratum",
+        "sealed_path": "files/0007-af15ff43fae7940d5b97dfdaf7f5e0eba6803c44ac8101bc320f9d8cb9552e5b",
+        "sha256": "af15ff43fae7940d5b97dfdaf7f5e0eba6803c44ac8101bc320f9d8cb9552e5b",
+        "source_url_or_id": "https://arxiv.org/pdf/1205.2448",
+        "version": "v3"
+      },
+      {
+        "bytes": 1927360,
+        "path": "sources/1206.7007v1.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "LAr 920 primary",
+        "sealed_path": "files/0008-18fe07c529e19ee0021e8365f4cc97ffe870a79dc425fc9f12dc3d9fad3634dd",
+        "sha256": "18fe07c529e19ee0021e8365f4cc97ffe870a79dc425fc9f12dc3d9fad3634dd",
+        "source_url_or_id": "https://arxiv.org/pdf/1206.7007",
+        "version": "v1"
+      },
+      {
+        "bytes": 708567,
+        "path": "sources/1312.4821v2.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "LAr reduced energies primary",
+        "sealed_path": "files/0009-f787d1203a1d98d126ff08cf36ab0e7849b78a339c6da63e4f625f3b130d9508",
+        "sha256": "f787d1203a1d98d126ff08cf36ab0e7849b78a339c6da63e4f625f3b130d9508",
+        "source_url_or_id": "https://arxiv.org/pdf/1312.4821",
+        "version": "v2"
+      },
+      {
+        "bytes": 598909,
+        "path": "sources/1404.6376v1.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "individual comparison grid",
+        "sealed_path": "files/0010-6e337f603fde1b534706d72b040203bf42519912800560d524b455957f13d758",
+        "sha256": "6e337f603fde1b534706d72b040203bf42519912800560d524b455957f13d758",
+        "source_url_or_id": "https://arxiv.org/pdf/1404.6376",
+        "version": "v1"
+      },
+      {
+        "bytes": 4070441,
+        "path": "sources/1506.06042v3.pdf",
+        "retrieval_date": "2026-12-28",
+        "role": "overlap provenance",
+        "sealed_path": "files/0011-04971dfad54401348e66d6bf39ea6ef43ac8e5b854ad313381d68df045ab40bc",
+        "sha256": "04971dfad54401348e66d6bf39ea6ef43ac8e5b854ad313381d68df045ab40bc",
+        "source_url_or_id": "https://arxiv.org/pdf/1506.06042v3",
+        "version": "v3"
+      },
+      {
+        "bytes": 22090,
+        "path": "spacal.tsv",
+        "retrieval_date": "2026-12-28",
+        "role": "individual SpaCal measurements",
+        "sealed_path": "files/0012-cf3527725319f869454940c19e06179b070d387bbc76d572a8f1e1b561baa626",
+        "sha256": "cf3527725319f869454940c19e06179b070d387bbc76d572a8f1e1b561baa626",
+        "source_url_or_id": "arXiv:1012.4355v1 T10\u201315",
+        "version": "T008-extract-1"
+      }
+    ],
+    "manifest_sha256": "852368e7d683a486536ac67ed1499a1b8998c1623da82c80fbd63e01562408a0",
+    "phase": 2,
+    "run_id": "77152804-e3d5-4c9a-a659-3191608b3c7b",
+    "schema_version": 1,
+    "task": "T010"
+  },
+  "task": "T010"
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Can two proton beam energies predict the scattering rate at a third? A test with individual H1 measurements at HERA",
+  "date": "30 December 2026",
+  "version_of": "C010",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "OpenAI GPT-6.3 Astra",
+    "tool": "Codex",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/c010-h1-prediction",
+  "review": "Automated review by Claude Opus 5.6 of earlier versions, verdict: pass. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "pass"
+  ],
+  "field": "particles",
+  "further_fields": [
+    "methodology"
+  ],
+  "keywords": [
+    "HERA",
+    "H1",
+    "longitudinal structure function",
+    "deep inelastic scattering",
+    "predictive power"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "We withheld the middle proton beam energy from fits to 62 H1 liquid-argon triplets and tested two further momentum transfers by extrapolation. We also compared 65 pairs of measurements from the backward calorimeter. We fixed the splits, scores, covariance checks and power criteria before the empirical run, after an earlier inventory had seen example rows.",
+  "environment": "Python 3.12.13, NumPy 2.5.2, SciPy 1.18.0, Matplotlib 3.11.1, pypdf 6.16.1, Poppler pdftotext 24.02.0",
+  "recompute": "Save the ten PDFs in data/sources using the filenames in code/DATA-MANIFEST.tsv and set up the environment in code/REPRODUCE.md. From the repository root run python -B code/prepare.py data/sources store and then python -B code/analyse.py store run with new output directories.",
+  "data": [
+    {
+      "url": "https://arxiv.org/pdf/0805.2809v2",
+      "what": "0805.2809v2 — earlier H1 provenance"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0904.0929",
+      "what": "0904.0929v2 — individual comparison grid"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0904.1092",
+      "what": "0904.1092v2 — individual comparison grid"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0904.3513",
+      "what": "0904.3513v2 — individual comparison grid"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1012.4355v1",
+      "what": "1012.4355v1 — SpaCal primary"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1205.2448",
+      "what": "1205.2448v3 — 920 luminosity erratum"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1206.7007",
+      "what": "1206.7007v1 — LAr 920 primary"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1312.4821",
+      "what": "1312.4821v2 — LAr reduced energies primary"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1404.6376",
+      "what": "1404.6376v1 — individual comparison grid"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1506.06042v3",
+      "what": "1506.06042v3 — overlap provenance"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "The two-response interpolation agreed with the 62 withheld measurements under the baseline error model. All five global tests were inconclusive.",
+      "value": 46.83,
+      "uncertainty": null,
+      "unit": "chi-square, 62 targets",
+      "label": "demonstrated",
+      "source_file": "results/analysis.json"
+    },
+    {
+      "statement": "At a 1% significance level, the primary test had little power to detect a rise of 5% of the endpoint mean on the 15 more sensitive targets.",
+      "value": 1.81,
+      "uncertainty": null,
+      "unit": "percent power",
+      "label": "demonstrated",
+      "source_file": "results/analysis.json"
+    },
+    {
+      "statement": "The SpaCal log energy ratio was higher at high inelasticity. The standard error assumes shared detector shifts.",
+      "value": 0.0551,
+      "uncertainty": 0.0159,
+      "unit": "difference of mean log ratios",
+      "label": "indicated",
+      "source_file": "results/analysis.json"
+    }
+  ],
+  "not_included": []
+}

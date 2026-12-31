@@ -1,0 +1,13 @@
+path	bytes	sha256	source_url_or_id	retrieval_date	version	role
+lar.tsv	20843	5da76efcd70632be65e2119630ac8397b6332978b8b8afa6b0092d418be3b6f1	arXiv:1312.4821v2 T3–4 + 1206.7007v1 T22,26 + 1205.2448v3	2026-12-28	T008-extract-1	individual LAr triplets
+sources/0805.2809v2.pdf	214181	d155087369f912d028383745ab088a446fa2614a07f0a4e84bb7aff7e6feded1	https://arxiv.org/pdf/0805.2809v2	2026-12-28	v2	earlier H1 provenance
+sources/0904.0929v2.pdf	3327865	1119d4b655f84d3abf1da08debd4856da7f8be424c38916c8e9da594120e1bfb	https://arxiv.org/pdf/0904.0929	2026-12-28	v2	individual comparison grid
+sources/0904.1092v2.pdf	359108	5e5644545974eab193230b96687cf24e479132aba2d723e246d559a10ab2255e	https://arxiv.org/pdf/0904.1092	2026-12-28	v2	individual comparison grid
+sources/0904.3513v2.pdf	640298	cd282815e6b88149680510acb671d3eb4a0c925a94585df376061ec48458fa7e	https://arxiv.org/pdf/0904.3513	2026-12-28	v2	individual comparison grid
+sources/1012.4355v1.pdf	1201225	684efad37e5cb947e64ce82077f0a150cfa190217bf7b5787629445b3f230de0	https://arxiv.org/pdf/1012.4355v1	2026-12-28	v1	SpaCal primary
+sources/1205.2448v3.pdf	309334	af15ff43fae7940d5b97dfdaf7f5e0eba6803c44ac8101bc320f9d8cb9552e5b	https://arxiv.org/pdf/1205.2448	2026-12-28	v3	920 luminosity erratum
+sources/1206.7007v1.pdf	1927360	18fe07c529e19ee0021e8365f4cc97ffe870a79dc425fc9f12dc3d9fad3634dd	https://arxiv.org/pdf/1206.7007	2026-12-28	v1	LAr 920 primary
+sources/1312.4821v2.pdf	708567	f787d1203a1d98d126ff08cf36ab0e7849b78a339c6da63e4f625f3b130d9508	https://arxiv.org/pdf/1312.4821	2026-12-28	v2	LAr reduced energies primary
+sources/1404.6376v1.pdf	598909	6e337f603fde1b534706d72b040203bf42519912800560d524b455957f13d758	https://arxiv.org/pdf/1404.6376	2026-12-28	v1	individual comparison grid
+sources/1506.06042v3.pdf	4070441	04971dfad54401348e66d6bf39ea6ef43ac8e5b854ad313381d68df045ab40bc	https://arxiv.org/pdf/1506.06042v3	2026-12-28	v3	overlap provenance
+spacal.tsv	22090	cf3527725319f869454940c19e06179b070d387bbc76d572a8f1e1b561baa626	arXiv:1012.4355v1 T10–15	2026-12-28	T008-extract-1	individual SpaCal measurements

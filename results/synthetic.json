@@ -1,0 +1,66 @@
+{
+  "status": "pass",
+  "seed": 8003,
+  "generator": "PCG64",
+  "draws_per_forecast": 10000,
+  "absolute_tolerance": 1e-09,
+  "forecasts": {
+    "A": {
+      "mean_pull": -0.00016372253568842576,
+      "sd_pull": 0.9994251186727405,
+      "rejection": 0.0102,
+      "max_noiseless_error": 2.220446049250313e-16,
+      "injected_p": 3.2762981049271553e-35
+    },
+    "A0": {
+      "mean_pull": -0.0008711448703586053,
+      "sd_pull": 1.0039224271041274,
+      "rejection": 0.0098,
+      "max_noiseless_error": 4.440892098500626e-16,
+      "injected_p": 3.505906188084981e-35
+    },
+    "P": {
+      "mean_pull": 0.005881128646108244,
+      "sd_pull": 1.001311675626601,
+      "rejection": 0.0094,
+      "max_noiseless_error": 0.0,
+      "injected_p": 9.694436943956646e-29
+    },
+    "S0": {
+      "mean_pull": -0.006608506955757206,
+      "sd_pull": 0.9981944681899371,
+      "rejection": 0.0094,
+      "max_noiseless_error": 8.881784197001252e-16,
+      "injected_p": 5.843039494655512e-49
+    },
+    "S1": {
+      "mean_pull": 0.0007987263561520403,
+      "sd_pull": 0.9983109267802244,
+      "rejection": 0.0102,
+      "max_noiseless_error": 1.4432899320127035e-13,
+      "injected_p": 9.24642251939441e-49
+    }
+  },
+  "mock_cli_outputs": [
+    "results/analysis.json",
+    "results/figures/test.pdf",
+    "results/observations.tsv"
+  ],
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "pypdf": "6.16.1"
+  },
+  "corruption_rejected": true,
+  "checks": [
+    "noiseless",
+    "injection",
+    "target independence",
+    "scale cancellation",
+    "signed covariance",
+    "correction once",
+    "fixed covariance calibration"
+  ]
+}

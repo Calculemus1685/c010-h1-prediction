@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-28T11:02:24.777089+01:00",
+  "entry_point": "code/analyse.py",
+  "input_roots": [
+    "code",
+    "results/synthetic.json",
+    "RUNBOOK.md"
+  ],
+  "kind": "code-synthetic",
+  "project_inputs": [
+    {
+      "bytes": 1694,
+      "path": "RUNBOOK.md",
+      "sha256": "000af7d9f913fb4f5d508ca4b1a5d70272f7d9d8bd2cb1dc4842c850d22c92c6"
+    },
+    {
+      "bytes": 22364,
+      "path": "code/analyse.py",
+      "sha256": "072bf225812f20886484b69dced42dda56398bd831c57c7449377c6a704b3c83"
+    },
+    {
+      "bytes": 10861,
+      "path": "code/extract.py",
+      "sha256": "53b76e6f9b6c5427be506e5ad5657eef5d05d076ca43357152929e31f8f7e24b"
+    },
+    {
+      "bytes": 19125,
+      "path": "code/validate.py",
+      "sha256": "dd530fca7623dffb9588c820bc76bc69248a44b86f5b5bba507fab5fc0a6d076"
+    },
+    {
+      "bytes": 1705,
+      "path": "results/synthetic.json",
+      "sha256": "898ac443f18f20473ad37899bfb78659347fb7740def39ca97fae24ebfce3a76"
+    }
+  ],
+  "run_id": "77152804-e3d5-4c9a-a659-3191608b3c7b",
+  "schema_version": 2,
+  "sealed_record": null,
+  "task": "T010"
+}
